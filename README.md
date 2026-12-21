@@ -95,6 +95,7 @@ A curated list of papers that **define, analyze, or evaluate geospatial embeddin
 | **PFFs** | **Planetary Feature Fields are Scalable Earth Representations** | Arxiv 2026 | [PFFs](https://arxiv.org/abs/2609.37784) | null |
 | **E²Forecast** | **Forecasting Earth Surface Change in Embedding Space** | Arxiv 2026 | [E²Forecast](https://arxiv.org/abs/2611.02211) | [Code](https://github.com/ucam-eo/e2forecast) |
 | **GEOSAE** | **Decomposing Earth Embeddings with Sparse Autoencoders** | Neurips 2026 Oral | [GEOSAE](https://arxiv.org/abs/2611.11398) | [Code](https://github.com/EarthyScience/geosae) |
+| - | **Exploring complementarity towards enhanced remote sensing foundation models** | GIScience & Remote Sensing 2026 | [Paper](https://doi.org/10.1080/15481603.2026.2775164) | [Code](https://github.com/DavidePiccinini98/Complementarity_of_Remote_Sensing_Foundation_Models) |
 
 ---
 
