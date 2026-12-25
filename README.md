@@ -40,6 +40,7 @@ A curated list of papers that **define, analyze, or evaluate geospatial embeddin
 | **HybridSlepian** | **Localized, High-resolution Geographic Representations with Slepian Functions** | Arxiv 2026 | [HybridSlepian](https://arxiv.org/abs/2602.00392) | [Code](https://github.com/arjunarao619/SlepianPosEnc) | null |
 | **LIANet** | **Location Is All You Need: Continuous Spatiotemporal Neural Representations of Earth Observation Data** | Arxiv 2026 | [LIANet](https://arxiv.org/abs/2604.07092) | [Code](https://github.com/mojganmadadi/LIANet) | [Dataset](https://drive.google.com/drive/folders/1YKtqOJsDsCeZ_k-cpG902H2V6FQdGkzr?usp=sharing) |
 | **TTE** | **Tessellating The Earth** | ECCV 2026 | [TTE](https://arxiv.org/abs/2606.27514) | [Code](https://github.com/mvrl/TTE) | null |
+| **TerraNova** | **TerraNova: A Foundation Model for the Anthropocene** | Arxiv 2026 | [TerraNova](https://arxiv.org/abs/2607.29527) | [Code](https://github.com/crp94/terranova-model) | null |
 | **MIND** | **MIND the Gap: A Geographic Implicit Neural Representation with Adjustable Spatial Scale** | Arxiv 2026 | [MIND](https://arxiv.org/abs/2609.25454) | [Code](https://github.com/taylor-geospatial/mind) | [Dataset](https://source.coop/tge-labs/mind) |
 | **LoCA** | **LoCA: Enabling Multi-Modality in Geospatial Location Encoders** | Arxiv 2026 | [LoCA](https://arxiv.org/abs/2610.32894) | [Code](https://github.com/eleannavali/LoCA) | null |
 
